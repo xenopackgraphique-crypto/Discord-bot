@@ -1,0 +1,13 @@
+# ═══════════════════════════════════════════════════════════════
+#  CONFIG BOT — Remplis les valeurs ci-dessous
+# ═══════════════════════════════════════════════════════════════
+
+# Token du bot (Discord Developer Portal → ton app → Bot → Token)
+DISCORD_TOKEN=*****
+
+# Ton User ID Discord (clic droit sur ton pseudo → Copier l'identifiant)
+OWNER_ID=1483241293650853888
+
+# ID du salon où le bot envoie les updates Roblox automatiques
+# (clic droit sur le salon → Copier l'identifiant)
+DISCORD_CHANNEL_ID=1497572986943836172
